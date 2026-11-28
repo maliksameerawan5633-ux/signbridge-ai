@@ -1,0 +1,7 @@
+# SignBridge AI - Milestones 1-2 (webcam + hand detection)
+# MediaPipe is pinned to 0.10.21 because newer releases removed the
+# classic `mp.solutions.hands` API that this project uses.
+mediapipe==0.10.21
+opencv-python>=4.8,<4.12
+numpy>=1.26,<2
+pytest>=8.0
