@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# SignBridge AI: large data and trained models (never commit these)
+datasets/**/*
+!datasets/**/.gitkeep
+models/**/*.h5
+models/**/*.keras
+models/**/*.pkl
+models/**/*.joblib
+*.mp4
+*.avi
